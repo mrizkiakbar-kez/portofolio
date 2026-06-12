@@ -190,7 +190,7 @@ export function About() {
                   Bachelor of Science in Information Technology
                 </div>
                 <div style={{ fontFamily: "Inter, sans-serif", fontSize: 14, color: "#64748B", marginTop: 4 }}>
-                  University of Technology · 2022 – Present
+                  Universitas Brawijaya · 2025 – Present
                 </div>
                 <div style={{ fontFamily: "Inter, sans-serif", fontSize: 13, color: "#2563EB", marginTop: 6, fontWeight: 500 }}>
                   GPA: 3.85 / 4.00 · Dean's List
